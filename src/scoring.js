@@ -75,4 +75,3 @@ export function buildShareText(profile, labels, totalLooks) {
     "Please use this to recommend my best clothing shapes and stores.",
   ].join("\n");
 }
-

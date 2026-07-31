@@ -38,4 +38,3 @@ test("habit rankings preserve frequency and share text is readable", () => {
 test("topEntries enforces a threshold", () => {
   assert.deepEqual(topEntries([{ key: "a", score: 2 }, { key: "b", score: 0.4 }], 3, 1), [{ key: "a", score: 2 }]);
 });
-

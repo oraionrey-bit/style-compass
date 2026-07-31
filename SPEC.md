@@ -43,4 +43,3 @@ specific garment shapes without treating body concerns as fixed rules.
 - No purchasing or affiliate links.
 - No account, tracking pixel, analytics, or remote database.
 - No claim that a generated outfit is an exact purchasable product.
-

@@ -201,4 +201,3 @@ app.addEventListener("click", async (event) => {
 });
 
 render();
-
